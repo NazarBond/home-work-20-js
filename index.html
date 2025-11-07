@@ -1,0 +1,122 @@
+<!-- <!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 1 і 2</title>
+  <style>
+    /* --- Завдання 1: Галерея --- */
+    .gallery {
+      display: flex;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    .image {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      cursor: pointer;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+
+    .image:hover {
+      transform: scale(1.05);
+    }
+
+    /* --- Завдання 2: Колекція div --- */
+    #controls {
+      margin: 40px 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #boxes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    button {
+      padding: 5px 10px;
+      border: none;
+      border-radius: 6px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <h2>Завдання 1: Галерея зображень</h2>
+
+  <ul class="gallery">
+    <li><img class="image" src="https://images.pexels.com/photos/4617294/pexels-photo-4617294.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/11815778/pexels-photo-11815778.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/6195166/pexels-photo-6195166.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/6957926/pexels-photo-6957926.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/15520825/pexels-photo-15520825.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+  </ul>
+
+  <hr>
+
+  <h2>Завдання 2: Створення та очищення колекції</h2>
+
+  <div id="controls">
+    <input type="number" min="0" max="100" step="1" placeholder="Кількість елементів" />
+    <button type="button" data-action="render">Створити</button>
+    <button type="button" data-action="destroy">Очистити</button>
+  </div>
+
+  <div id="boxes"></div>
+
+  <!-- Підключення JavaScript -->
+  <!-- <script src="script.js"></script>
+</body>
+</html> --> -->
+
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання 1 і 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Завдання 1: Галерея зображень</h2>
+
+  <ul class="gallery">
+    <li><img class="image" src="https://images.pexels.com/photos/4617294/pexels-photo-4617294.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/11815778/pexels-photo-11815778.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/6195166/pexels-photo-6195166.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/6957926/pexels-photo-6957926.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+    <li><img class="image" src="https://images.pexels.com/photos/15520825/pexels-photo-15520825.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="зображення"></li>
+  </ul>
+
+  <hr>
+
+  <h2>Завдання 2: Створення та очищення колекції</h2>
+
+ <div id="controls">
+  <input type="number" min="0" max="100" step="1" placeholder="Кількість елементів" />
+  <button type="button" data-action="render">Створити</button>
+  <button type="button" data-action="destroy">Очистити</button>
+</div>
+
+<div id="boxes"></div>
+
+</body>
+<script src="script.js"></script>
+</html>
